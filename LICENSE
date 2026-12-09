@@ -1,21 +1,33 @@
-MIT License
+Creative Commons Attribution 4.0 International (CC BY 4.0)
 
-Copyright (c) 2026 Mahmou Rokaya
+Copyright (c) 2026 Mahmoud Rokaya
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+BDA–EHHO Color Visual Cryptography
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+The original materials contained in this repository, including source code, experimental implementations, research documentation, experimental results, statistical analyses, and supplementary materials, are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0), unless otherwise indicated.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+Under this license, you are free to:
+
+- Share — copy and redistribute the material in any medium or format.
+- Adapt — remix, transform, and build upon the material for any purpose, including commercial purposes.
+
+The licensor cannot revoke these freedoms as long as you follow the license terms.
+
+Under the following terms:
+
+- Attribution — You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.
+- No additional restrictions — You may not apply legal terms or technological measures that legally restrict others from doing anything the license permits.
+
+Third-party datasets, software libraries, algorithms, and externally sourced materials remain subject to their respective licenses and ownership conditions. This license applies only to materials for which the copyright holder has the necessary licensing rights.
+
+The licensed materials are provided on an "AS IS" basis, without warranties or guarantees of any kind, subject to the terms and limitations of the Creative Commons Attribution 4.0 International License.
+
+The complete and legally binding license text is available at:
+
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+A human-readable summary of the license is available at:
+
+https://creativecommons.org/licenses/by/4.0/
+
+SPDX-License-Identifier: CC-BY-4.0
