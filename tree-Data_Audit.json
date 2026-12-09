@@ -1,0 +1,127 @@
+{
+  "sha": "b5149c501b237c4a794852a8796bb8cc2b90a9f7",
+  "url": "https://api.github.com/repos/mahmoudrokaya/BDA-EHHO-Color-Visual-Cryptography/git/trees/b5149c501b237c4a794852a8796bb8cc2b90a9f7",
+  "tree": [
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "83972fadc2724842e111d0d3e2829a59ae3d3f45",
+      "size": 4628,
+      "url": "https://api.github.com/repos/mahmoudrokaya/BDA-EHHO-Color-Visual-Cryptography/git/blobs/83972fadc2724842e111d0d3e2829a59ae3d3f45"
+    },
+    {
+      "path": "LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2d47b1ef68707addee2001dc17b8fa407f01a3ee",
+      "size": 1070,
+      "url": "https://api.github.com/repos/mahmoudrokaya/BDA-EHHO-Color-Visual-Cryptography/git/blobs/2d47b1ef68707addee2001dc17b8fa407f01a3ee"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "698a8452ef49cb3025a72328200b96398c26066e",
+      "size": 268,
+      "url": "https://api.github.com/repos/mahmoudrokaya/BDA-EHHO-Color-Visual-Cryptography/git/blobs/698a8452ef49cb3025a72328200b96398c26066e"
+    },
+    {
+      "path": "color_mode_summary.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b18ea2cae9a845d372eb383422617f0d01f66270",
+      "size": 103,
+      "url": "https://api.github.com/repos/mahmoudrokaya/BDA-EHHO-Color-Visual-Cryptography/git/blobs/b18ea2cae9a845d372eb383422617f0d01f66270"
+    },
+    {
+      "path": "dataset_audit.xlsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a7a163df2a5655bc150a81d14b5ee8046b86690e",
+      "size": 193061,
+      "url": "https://api.github.com/repos/mahmoudrokaya/BDA-EHHO-Color-Visual-Cryptography/git/blobs/a7a163df2a5655bc150a81d14b5ee8046b86690e"
+    },
+    {
+      "path": "dataset_audit_report.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "24d506b741f73762b9d21776443b342f47fdce1d",
+      "size": 7434,
+      "url": "https://api.github.com/repos/mahmoudrokaya/BDA-EHHO-Color-Visual-Cryptography/git/blobs/24d506b741f73762b9d21776443b342f47fdce1d"
+    },
+    {
+      "path": "dataset_audit_summary.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "adadaa969dffe89f33e7581455a59611075bed4c",
+      "size": 563,
+      "url": "https://api.github.com/repos/mahmoudrokaya/BDA-EHHO-Color-Visual-Cryptography/git/blobs/adadaa969dffe89f33e7581455a59611075bed4c"
+    },
+    {
+      "path": "duplicates.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7d1d8c32a2e509230e077966f93b3affe9381b1d",
+      "size": 3921,
+      "url": "https://api.github.com/repos/mahmoudrokaya/BDA-EHHO-Color-Visual-Cryptography/git/blobs/7d1d8c32a2e509230e077966f93b3affe9381b1d"
+    },
+    {
+      "path": "extension_summary.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "09ec41dbc0dd92b2b480198c02a4e9ab271191a2",
+      "size": 336,
+      "url": "https://api.github.com/repos/mahmoudrokaya/BDA-EHHO-Color-Visual-Cryptography/git/blobs/09ec41dbc0dd92b2b480198c02a4e9ab271191a2"
+    },
+    {
+      "path": "file_inventory.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a7dbf122d7d692e4904d6a1fc9048b163c9072bc",
+      "size": 215287,
+      "url": "https://api.github.com/repos/mahmoudrokaya/BDA-EHHO-Color-Visual-Cryptography/git/blobs/a7dbf122d7d692e4904d6a1fc9048b163c9072bc"
+    },
+    {
+      "path": "folder_summary.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c78e0474c795f0bfcb82cf1d00d0351c88c9adb4",
+      "size": 1540,
+      "url": "https://api.github.com/repos/mahmoudrokaya/BDA-EHHO-Color-Visual-Cryptography/git/blobs/c78e0474c795f0bfcb82cf1d00d0351c88c9adb4"
+    },
+    {
+      "path": "image_dimension_summary.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b615358d6fca0f8f8ed7101a9705a40d4f81e726",
+      "size": 124,
+      "url": "https://api.github.com/repos/mahmoudrokaya/BDA-EHHO-Color-Visual-Cryptography/git/blobs/b615358d6fca0f8f8ed7101a9705a40d4f81e726"
+    },
+    {
+      "path": "image_inventory.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9ab0eaef23b0c3e761ce59f9539a2b3991b863bf",
+      "size": 126505,
+      "url": "https://api.github.com/repos/mahmoudrokaya/BDA-EHHO-Color-Visual-Cryptography/git/blobs/9ab0eaef23b0c3e761ce59f9539a2b3991b863bf"
+    },
+    {
+      "path": "split_summary.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ea3e2a3107b69357f4605dcd033c7df7d5895acc",
+      "size": 153,
+      "url": "https://api.github.com/repos/mahmoudrokaya/BDA-EHHO-Color-Visual-Cryptography/git/blobs/ea3e2a3107b69357f4605dcd033c7df7d5895acc"
+    },
+    {
+      "path": "unreadable_files.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "af0744ae0a655a95ccd696cb1dc27e7f120434b2",
+      "size": 5,
+      "url": "https://api.github.com/repos/mahmoudrokaya/BDA-EHHO-Color-Visual-Cryptography/git/blobs/af0744ae0a655a95ccd696cb1dc27e7f120434b2"
+    }
+  ],
+  "truncated": false
+}

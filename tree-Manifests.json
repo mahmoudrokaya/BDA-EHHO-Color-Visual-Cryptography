@@ -1,0 +1,55 @@
+{
+  "sha": "19a089614cedf80d74e27775b9308e7d66aba3e8",
+  "url": "https://api.github.com/repos/mahmoudrokaya/BDA-EHHO-Color-Visual-Cryptography/git/trees/19a089614cedf80d74e27775b9308e7d66aba3e8",
+  "tree": [
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "83972fadc2724842e111d0d3e2829a59ae3d3f45",
+      "size": 4628,
+      "url": "https://api.github.com/repos/mahmoudrokaya/BDA-EHHO-Color-Visual-Cryptography/git/blobs/83972fadc2724842e111d0d3e2829a59ae3d3f45"
+    },
+    {
+      "path": "LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2d47b1ef68707addee2001dc17b8fa407f01a3ee",
+      "size": 1070,
+      "url": "https://api.github.com/repos/mahmoudrokaya/BDA-EHHO-Color-Visual-Cryptography/git/blobs/2d47b1ef68707addee2001dc17b8fa407f01a3ee"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "698a8452ef49cb3025a72328200b96398c26066e",
+      "size": 268,
+      "url": "https://api.github.com/repos/mahmoudrokaya/BDA-EHHO-Color-Visual-Cryptography/git/blobs/698a8452ef49cb3025a72328200b96398c26066e"
+    },
+    {
+      "path": "dataset_manifest.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3492f585e7533c3423b7ef7e8f47be8f1a0bdf12",
+      "size": 59346,
+      "url": "https://api.github.com/repos/mahmoudrokaya/BDA-EHHO-Color-Visual-Cryptography/git/blobs/3492f585e7533c3423b7ef7e8f47be8f1a0bdf12"
+    },
+    {
+      "path": "dataset_manifest.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "da5176e875580cc0ef38e0842eebb39e94c6665a",
+      "size": 132975,
+      "url": "https://api.github.com/repos/mahmoudrokaya/BDA-EHHO-Color-Visual-Cryptography/git/blobs/da5176e875580cc0ef38e0842eebb39e94c6665a"
+    },
+    {
+      "path": "dataset_manifest_summary.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c1854c5f16acb6283584f13492be252aa3aec43b",
+      "size": 193,
+      "url": "https://api.github.com/repos/mahmoudrokaya/BDA-EHHO-Color-Visual-Cryptography/git/blobs/c1854c5f16acb6283584f13492be252aa3aec43b"
+    }
+  ],
+  "truncated": false
+}

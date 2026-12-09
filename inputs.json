@@ -1,0 +1,77 @@
+{
+  "BSR_bsds500.tgz": {
+    "url": "https://www2.eecs.berkeley.edu/Research/Projects/CS/vision/grouping/BSR/BSR_bsds500.tgz",
+    "sha256": "97e49d31764f3912f0c4122707d53062ac9e783ba0f095e447a4d53c1a41af8e",
+    "bytes": 70763455
+  },
+  "E7_E8_v1.zip": {
+    "url": "https://raw.githubusercontent.com/mahmoudrokaya/BDA-EHHO-Color-Visual-Cryptography/1b2df82f713dffabf50ef5c7e0b55028fa89bc20/E7_E8_v1.zip",
+    "sha256": "1ddc35f3c2bc0915540c64201848caa19163313d0759a3382e32f2b22f71f7d2",
+    "bytes": 12048173
+  },
+  "upstream/E4_Multiobjective_Comparative_Experiment.zip": {
+    "url": "https://raw.githubusercontent.com/mahmoudrokaya/BDA-EHHO-Color-Visual-Cryptography/64ff0e39d0f8d84e4978a0f4e70a2c9c020ecef4/E4_Multiobjective_Comparative_Experiment.zip",
+    "sha256": "5f72812b1bddbccd16858e21493f79f8e6e8118ccb332abe05262f8c9e0b9761",
+    "bytes": 11406
+  },
+  "upstream/E7_E8_Complete_Package.zip": {
+    "url": "https://raw.githubusercontent.com/mahmoudrokaya/BDA-EHHO-Color-Visual-Cryptography/64ff0e39d0f8d84e4978a0f4e70a2c9c020ecef4/E7_E8_Complete_Package.zip",
+    "sha256": "c468827d0a6998b8df714cb95db6068260b11893e38bc5a63e4cb7568f780231",
+    "bytes": 10508
+  },
+  "upstream/Group1_Baseline_Fidelity_Correction.zip": {
+    "url": "https://raw.githubusercontent.com/mahmoudrokaya/BDA-EHHO-Color-Visual-Cryptography/64ff0e39d0f8d84e4978a0f4e70a2c9c020ecef4/Group1_Baseline_Fidelity_Correction.zip",
+    "sha256": "59389c4cef39a8bbb238976833b1397b4c3b2675d22b0011ef3e229bb9365db2",
+    "bytes": 9620
+  },
+  "upstream/Group1_Common_VC_Core.zip": {
+    "url": "https://raw.githubusercontent.com/mahmoudrokaya/BDA-EHHO-Color-Visual-Cryptography/64ff0e39d0f8d84e4978a0f4e70a2c9c020ecef4/Group1_Common_VC_Core.zip",
+    "sha256": "9a2d95bb8d315d727dec158a4ace2c35a584a290c2be1e12359ee515e0f66e1e",
+    "bytes": 8836
+  },
+  "upstream/Group2_100Image_Confirmation.zip": {
+    "url": "https://raw.githubusercontent.com/mahmoudrokaya/BDA-EHHO-Color-Visual-Cryptography/64ff0e39d0f8d84e4978a0f4e70a2c9c020ecef4/Group2_100Image_Confirmation.zip",
+    "sha256": "4cf8e6e3c581dd1f211cc600a9dcc69866d5c399c6734cd6794986c5e088c798",
+    "bytes": 22534
+  },
+  "upstream/Group2_HHO_Progression.zip": {
+    "url": "https://raw.githubusercontent.com/mahmoudrokaya/BDA-EHHO-Color-Visual-Cryptography/64ff0e39d0f8d84e4978a0f4e70a2c9c020ecef4/Group2_HHO_Progression.zip",
+    "sha256": "d23f3f6625b1c05a27c1a5bb9d25303006535d15b8054b643da9eaa7c960456c",
+    "bytes": 14457
+  },
+  "upstream/Group2_Mechanism_Calibration.zip": {
+    "url": "https://raw.githubusercontent.com/mahmoudrokaya/BDA-EHHO-Color-Visual-Cryptography/64ff0e39d0f8d84e4978a0f4e70a2c9c020ecef4/Group2_Mechanism_Calibration.zip",
+    "sha256": "45ccff5ec5edb4a495a1fd9c2239f165101711e8cd532f05ba704aae702e98cb",
+    "bytes": 11821
+  },
+  "upstream/Group2_VC_Fitness_Cache_Acceleration.zip": {
+    "url": "https://raw.githubusercontent.com/mahmoudrokaya/BDA-EHHO-Color-Visual-Cryptography/64ff0e39d0f8d84e4978a0f4e70a2c9c020ecef4/Group2_VC_Fitness_Cache_Acceleration.zip",
+    "sha256": "dfa60fb39cfc3c745cf28137d0c49d0fd5f1105a3cd2f9a9fe75c1597ee85f67",
+    "bytes": 3179
+  },
+  "upstream/Group3_Final_Objective_Freeze.zip": {
+    "url": "https://raw.githubusercontent.com/mahmoudrokaya/BDA-EHHO-Color-Visual-Cryptography/64ff0e39d0f8d84e4978a0f4e70a2c9c020ecef4/Group3_Final_Objective_Freeze.zip",
+    "sha256": "468e2ad69b86a4b9e8d36f3c409f5d873b5ce1090b537d6d30ea674d1caa55ba",
+    "bytes": 7990
+  },
+  "upstream/Group3_MO_BDA_EHHO.zip": {
+    "url": "https://raw.githubusercontent.com/mahmoudrokaya/BDA-EHHO-Color-Visual-Cryptography/64ff0e39d0f8d84e4978a0f4e70a2c9c020ecef4/Group3_MO_BDA_EHHO.zip",
+    "sha256": "09cb5d621643b39dfe5726fa8c91efb70c3a1794485dc56374f38b1982e68750",
+    "bytes": 11124
+  },
+  "upstream/dataset_manifest.csv": {
+    "url": "https://raw.githubusercontent.com/mahmoudrokaya/BDA-EHHO-Color-Visual-Cryptography/19a089614cedf80d74e27775b9308e7d66aba3e8/dataset_manifest.csv",
+    "sha256": "19bea6fb6ac519139c0d2a43198df5d598ab53fb87482ea0ced7c4aff58db231",
+    "bytes": 59346
+  },
+  "upstream/confirmation_raw_results.csv": {
+    "url": "https://raw.githubusercontent.com/mahmoudrokaya/BDA-EHHO-Color-Visual-Cryptography/083dbe5c3c984bea2da42a206dc2fee2e4629c9a/confirmation_raw_results.csv",
+    "sha256": "fb141b3a9e2b5d1f9941e1be7d7e382acc5fc462f8e960b52ccff271322744dc",
+    "bytes": 477558
+  },
+  "upstream/image_inventory.csv": {
+    "url": "https://raw.githubusercontent.com/mahmoudrokaya/BDA-EHHO-Color-Visual-Cryptography/b5149c501b237c4a794852a8796bb8cc2b90a9f7/image_inventory.csv",
+    "sha256": "c15447d9b18347709fb3ee7bef8cced879bdd4852a1a5d7ed0cb78e02dd837c0",
+    "bytes": 126505
+  }
+}
