@@ -1,0 +1,29 @@
+﻿Main author verification  |  Progressive HHO and color visual cryptography
+
+The Code and Data folders contain the E11–E13 programs and results. The Earlier-checks folder contains the additional calculations from the original results. Figure-A1.png is the same flowchart embedded in Appendix A. The manuscript and the point-by-point response are in the separate two-document ZIP.
+
+Earlier-checks/results
+E1-E3-table8.csv reproduces the scalar fitness summary in Table 8.
+E4-image-medians.csv and E4-quantiles.csv contain the image-level indicator summaries.
+E7-size-summary.csv reports the separate-reference and equal-size comparisons with NSGA-II in Section 4.2 and replies 1.5 and 3.2. E7-summary.csv gives the indicators by method.
+E9-by-family-group.csv gives the central-block and other-family measurements in Section 4.3 and supports reply 2.8. E9-by-damage.csv contains the 200 damage summaries.
+E10-pass-rates.csv gives the pooled and within-run statistical test rates for reply 2.10.
+
+Earlier-checks/README.txt gives the reproduction steps for those calculations. Keep this folder separate from Code. Each uses its own input list. The original data and GitHub archives can be retrieved using the respective fetch_inputs.py scripts.
+
+E11–E13  |  New experiments
+
+No installation is required to read the CSV files in Data/results. Start with Data/DATA-DICTIONARY.txt for definitions and Code/README.txt for instructions to reproduce the analyses or run new searches.
+
+Section 4.1  |  E11
+E11_summary.csv and E11_paired.csv cover the two isolated operators and the hybrid. recent_images.csv and recent_paired.csv cover the three additional optimizers. The three algorithms were adapted to Python from MATLAB. DOA was excluded as explained in reply 2.9.
+
+Section 4.2  |  E12
+E12_summary.csv and E12_paired.csv give the primary sensitivity results. E12_active_summary.csv reports the exploratory comparison at a threshold of 0.90. The 30% condition is shared across both analyses.
+
+Section 4.5  |  E13
+E13_summary.csv, E13_dimension.csv, E13_diversity.csv and E13_paired.csv give the results by function and dimension and the statistical comparisons.
+
+Replay.csv checks the 500 scalar and 500 multi-objective baseline reproductions. The same image and run identify each pair. The original images are not included. The input script retrieves the dataset and the pinned GitHub files for reproduction.
+
+Keep the archived results unchanged and use a separate working copy of the Code folder for any rerun.
